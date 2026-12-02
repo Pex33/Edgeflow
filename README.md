@@ -52,4 +52,4 @@ If Edgeflow stops working after a while, also check your phone's battery setting
 
 ## Support the app
 
-Edgeflow is free and always will be. If you like it, a donation link will be added here later.
+If you like Edgeflow, you can support it on [Ko-fi](https://ko-fi.com/pex33).
